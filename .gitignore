@@ -1,0 +1,9 @@
+/.dbx/
+!/project.json
+/.agents/skills/doubao-plugin-creator
+/.agents/skills/doubao-plugin-app
+/.runtime/
+node_modules/
+dist/
+*.log
+*.err

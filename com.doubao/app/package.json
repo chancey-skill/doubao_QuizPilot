@@ -1,0 +1,13 @@
+{
+  "name": "quiz-sauce-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@doubao-dev/framework": "latest",
+    "@doubao-dev/template": "latest"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3"
+  }
+}

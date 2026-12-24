@@ -1,0 +1,215 @@
+{
+  "tools": [
+    {
+      "name": "import_quiz",
+      "description": "辅助工具：把对话侧模型已经整理好的题目数组 JSON 存入本地。本工具不拆题、不生成题目；分析和出题由豆包对话侧完成。",
+      "tool_type": "client",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "quiz_name": { "type": "string", "description": "题库名称，可选；缺省为“我的题库”。" },
+          "quiz_json": {
+            "type": "string",
+            "description": "必填，模型整理好的题目数组 JSON 字符串；每项需含 title 与合法 type。"
+          },
+          "text": {
+            "type": "string",
+            "description": "可选，整理题目所依据的原始资料备份；工具不据此拆题。"
+          }
+        }
+      },
+      "outputSchema": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "quiz_id": { "type": "string", "x-db-is-entity-id": true },
+            "title": { "type": "string" },
+            "question_count": { "type": "integer" },
+            "single_count": { "type": "integer" },
+            "multiple_count": { "type": "integer" },
+            "judge_count": { "type": "integer" },
+            "fill_count": { "type": "integer" },
+            "subjective_count": { "type": "integer" },
+            "wrong_count": { "type": "integer" }
+          },
+          "required": ["quiz_id", "title", "question_count"]
+        }
+      },
+      "_meta": { "ui": { "widgetId": "quiz_card" } }
+    },
+    {
+      "name": "list_quiz",
+      "description": "读取本地已保存的题库概要，用于展示刷题入口。",
+      "tool_type": "client",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "quiz_name": { "type": "string", "description": "可选，指定题库名称；缺省返回全部题库。" }
+        }
+      },
+      "outputSchema": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "quiz_id": { "type": "string", "x-db-is-entity-id": true },
+            "title": { "type": "string" },
+            "question_count": { "type": "integer" },
+            "single_count": { "type": "integer" },
+            "multiple_count": { "type": "integer" },
+            "judge_count": { "type": "integer" },
+            "fill_count": { "type": "integer" },
+            "subjective_count": { "type": "integer" },
+            "wrong_count": { "type": "integer" }
+          },
+          "required": ["quiz_id", "title", "question_count"]
+        }
+      },
+      "_meta": { "ui": { "widgetId": "quiz_card" } }
+    },
+    {
+      "name": "compose_paper",
+      "description": "辅助工具：把已有题库按考卷固定顺序（单选→多选→判断→填空→主观）重排成一份考卷，只排序选题，不出题。",
+      "tool_type": "client",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "quiz_name": { "type": "string", "description": "必填，要组卷的题库名称。" },
+          "limit_per_type": {
+            "type": "string",
+            "description": "可选，JSON 对象，按题型限制题量，如 {\"single\": 20, \"multiple\": 10}。"
+          }
+        }
+      },
+      "outputSchema": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "paper_id": { "type": "string", "x-db-is-entity-id": true },
+            "title": { "type": "string" },
+            "question_count": { "type": "integer" },
+            "single_count": { "type": "integer" },
+            "multiple_count": { "type": "integer" },
+            "judge_count": { "type": "integer" },
+            "fill_count": { "type": "integer" },
+            "subjective_count": { "type": "integer" }
+          },
+          "required": ["paper_id", "title", "question_count"]
+        }
+      },
+      "_meta": { "ui": { "widgetId": "quiz_card" } }
+    },
+    {
+      "name": "summarize_paper",
+      "description": "辅助工具：汇总一份考卷作答。客观题本地判分，主观题标记待对话侧模型评分；不替主观题打分。",
+      "tool_type": "client",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "quiz_name": { "type": "string", "description": "必填，考卷对应的题库名称。" },
+          "answers": {
+            "type": "string",
+            "description": "必填，作答数组 JSON：[{\"qid\": 1, \"answer\": \"A\"}]。"
+          }
+        }
+      },
+      "outputSchema": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "paper_id": { "type": "string", "x-db-is-entity-id": true },
+            "title": { "type": "string" },
+            "total": { "type": "integer" },
+            "objective_count": { "type": "integer" },
+            "objective_passed": { "type": "integer" },
+            "subjective_pending": { "type": "integer" },
+            "wrong_count": { "type": "integer" },
+            "items": { "type": "string" }
+          },
+          "required": ["paper_id", "title", "total"]
+        }
+      },
+      "_meta": { "ui": { "widgetId": "quiz_card" } }
+    },
+    {
+      "name": "match_sources",
+      "description": "辅助工具：按学校/课程关键词在本地站点清单里匹配候选条目，只做本地匹配，不联网。",
+      "tool_type": "client",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "keyword": { "type": "string", "description": "必填，学校名或课程名关键词。" }
+        }
+      },
+      "outputSchema": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "source_id": { "type": "string", "x-db-is-entity-id": true },
+            "school": { "type": "string" },
+            "course": { "type": "string" },
+            "site_name": { "type": "string" },
+            "url": { "type": "string" },
+            "note": { "type": "string" }
+          },
+          "required": ["source_id", "school", "course", "url"]
+        }
+      }
+    },
+    {
+      "name": "fetch_source",
+      "description": "辅助工具：GET 拉取指定 URL 的文本交回对话侧整理。仅取文本，不解析 docx/pdf；目标域名需在插件白名单内。",
+      "tool_type": "client",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "url": { "type": "string", "description": "必填，http/https 完整地址。" }
+        }
+      },
+      "outputSchema": {
+        "type": "object",
+        "properties": {
+          "url": { "type": "string" },
+          "status_code": { "type": "integer" },
+          "text": { "type": "string" }
+        },
+        "required": ["url", "text"]
+      }
+    },
+    {
+      "name": "submit_model_score",
+      "description": "辅助工具：把对话侧模型给出的主观题 AI 评分回写到本地题目。工具不替模型判分。",
+      "tool_type": "client",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "quiz_name": { "type": "string", "description": "必填，题库名称。" },
+          "qid": { "type": "integer", "description": "必填，题目 id。" },
+          "score": { "type": "number", "description": "可选，百分制或采分点得分；无法给分填 null。" },
+          "comment": { "type": "string", "description": "模型评语 / 答题分析。" },
+          "passed": { "type": "boolean", "description": "可选，是否通过。" }
+        },
+        "required": ["quiz_name", "qid", "comment"]
+      },
+      "outputSchema": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "quiz_id": { "type": "string", "x-db-is-entity-id": true },
+            "qid": { "type": "integer" },
+            "score": { "type": "number" },
+            "passed": { "type": "boolean" },
+            "comment": { "type": "string" },
+            "source": { "type": "string" }
+          },
+          "required": ["quiz_id", "qid", "comment"]
+        }
+      }
+    }
+  ]
+}

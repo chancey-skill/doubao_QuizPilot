@@ -1,0 +1,292 @@
+[
+  {
+    "id": 1,
+    "type": "single",
+    "title": "The word “agronomy” is mainly concerned with （ ）",
+    "options": [
+      "the science of soil management and crop production",
+      "the study of animal behavior",
+      "the research on environmental protection",
+      "the exploration of outer space"
+    ],
+    "answer": "A",
+    "score_points": [],
+    "explain": "agronomy（农学）主要研究土壤管理与作物生产。原卷未附标准答案，供参考。"
+  },
+  {
+    "id": 2,
+    "type": "single",
+    "title": "Which of the following words means “fertilizer” in English? （ ）",
+    "options": ["Pesticide", "Fertilizer", "Herbicide", "Insecticide"],
+    "answer": "B",
+    "score_points": [],
+    "explain": "Fertilizer 即肥料；Pesticide 农药、Herbicide 除草剂、Insecticide 杀虫剂。原卷未附标准答案，供参考。"
+  },
+  {
+    "id": 3,
+    "type": "single",
+    "title": "“Photosynthesis” is a process by which （ ）",
+    "options": [
+      "plants absorb water from the soil",
+      "plants convert light energy into chemical energy",
+      "animals digest food",
+      "bacteria decompose organic matter"
+    ],
+    "answer": "B",
+    "score_points": [],
+    "explain": "光合作用是植物把光能转化为化学能的过程。原卷未附标准答案，供参考。"
+  },
+  {
+    "id": 4,
+    "type": "single",
+    "title": "The term “hybrid” refers to （ ）",
+    "options": [
+      "a plant or animal produced by crossing two different species or varieties",
+      "a new type of machine used in agriculture",
+      "a chemical substance used to kill pests"
+    ],
+    "answer": "A",
+    "score_points": [],
+    "explain": "hybrid（杂交种）指由两个不同物种或品种杂交得到的动植物。原卷 D 选项缺失，未补干扰项。"
+  },
+  {
+    "id": 5,
+    "type": "single",
+    "title": "“Irrigation” is the process of （ ）",
+    "options": [
+      "removing water from the soil",
+      "adding water to the soil to help crops grow",
+      "harvesting crops",
+      "storing crops"
+    ],
+    "answer": "B",
+    "score_points": [],
+    "explain": "灌溉是向土壤补水、帮助作物生长的过程。原卷未附标准答案，供参考。"
+  },
+  {
+    "id": 6,
+    "type": "multiple",
+    "title": "Which of the following are types of fertilizers? （ ）",
+    "options": [
+      "Nitrogen fertilizers",
+      "Phosphorus fertilizers",
+      "Potassium fertilizers",
+      "Calcium fertilizers"
+    ],
+    "answer": ["A", "B", "C"],
+    "score_points": [],
+    "explain": "常见主要化肥为氮、磷、钾肥；钙肥不属于常规主要化肥类型。原卷未附标准答案，供参考。"
+  },
+  {
+    "id": 7,
+    "type": "multiple",
+    "title": "The benefits of sustainable agriculture include （ ）",
+    "options": [
+      "protecting the environment",
+      "ensuring food security",
+      "reducing the use of chemicals",
+      "increasing farmers' income"
+    ],
+    "answer": ["A", "B", "C", "D"],
+    "score_points": [],
+    "explain": "保护环境、保障粮食安全、减少化学品使用、增加农民收入均为可持续农业带来的收益。原卷未附标准答案，供参考。"
+  },
+  {
+    "id": 8,
+    "type": "multiple",
+    "title": "Which of the following are methods of soil conservation? （ ）",
+    "options": ["Terracing", "Contour plowing", "Cover cropping", "Overgrazing"],
+    "answer": ["A", "B", "C"],
+    "score_points": [],
+    "explain": "梯田、等高耕作、覆盖作物是保持水土措施；过度放牧会破坏土壤。原卷未附标准答案，供参考。"
+  },
+  {
+    "id": 9,
+    "type": "multiple",
+    "title": "The functions of the root system of a plant are （ ）",
+    "options": [
+      "absorbing water",
+      "absorbing nutrients",
+      "anchoring the plant in the soil",
+      "producing flowers"
+    ],
+    "answer": ["A", "B", "C"],
+    "score_points": [],
+    "explain": "根系负责吸水、吸收养分、固定植株；开花不是根系功能。原卷未附标准答案，供参考。"
+  },
+  {
+    "id": 10,
+    "type": "multiple",
+    "title": "The factors that can cause crop failure are （ ）",
+    "options": ["drought", "flood", "pests and diseases", "proper irrigation"],
+    "answer": ["A", "B", "C"],
+    "score_points": [],
+    "explain": "干旱、洪涝、病虫害会导致歉收；合理灌溉是增产措施。原卷未附标准答案，供参考。"
+  },
+  {
+    "id": 11,
+    "type": "judge",
+    "title": "“Agronomy” only focuses on the study of crop diseases. （ ）",
+    "answer": "错",
+    "score_points": [],
+    "explain": "农学不只研究病害，还包括土壤管理、作物生产等。原卷未附标准答案，供参考。"
+  },
+  {
+    "id": 12,
+    "type": "judge",
+    "title": "“Pest” refers to any organism that causes damage to crops. （ ）",
+    "answer": "对",
+    "score_points": [],
+    "explain": "害虫/有害生物指危害作物的生物。原卷未附标准答案，供参考。"
+  },
+  {
+    "id": 13,
+    "type": "judge",
+    "title": "“Organic farming” uses a large amount of synthetic fertilizers and pesticides. （ ）",
+    "answer": "错",
+    "score_points": [],
+    "explain": "有机农业减少使用合成化肥与农药。原卷未附标准答案，供参考。"
+  },
+  {
+    "id": 14,
+    "type": "judge",
+    "title": "“Soil erosion” is the process of soil being washed or blown away. （ ）",
+    "answer": "对",
+    "score_points": [],
+    "explain": "土壤侵蚀指土壤被水冲走或被风蚀。原卷未附标准答案，供参考。"
+  },
+  {
+    "id": 15,
+    "type": "judge",
+    "title": "“Crop rotation” is the practice of growing the same crop in the same field year after year. （ ）",
+    "answer": "错",
+    "score_points": [],
+    "explain": "轮作是逐年换种不同作物；连年种植同一种作物是连作。原卷未附标准答案，供参考。"
+  },
+  {
+    "id": 16,
+    "type": "fill",
+    "title": "The main factors affecting crop growth include sunlight, temperature, water and ______.",
+    "answer": "soil",
+    "score_points": ["soil", "nutrients", "moisture"],
+    "explain": "影响作物生长的主要因素包括阳光、温度、水分和土壤。原卷未附标准答案，近义可接受。"
+  },
+  {
+    "id": 17,
+    "type": "fill",
+    "title": "______ is a chemical substance used to control weeds.",
+    "answer": "Herbicide",
+    "score_points": ["Herbicide", "herbicide"],
+    "explain": "除草剂用于防除杂草。原卷未附标准答案，供参考。"
+  },
+  {
+    "id": 18,
+    "type": "fill",
+    "title": "The process of growing crops in a greenhouse is called ______ cultivation.",
+    "answer": "greenhouse",
+    "score_points": ["greenhouse"],
+    "explain": "在温室里种植作物称为温室栽培。原卷未附标准答案，供参考。"
+  },
+  {
+    "id": 19,
+    "type": "fill",
+    "title": "A ______ is a person who studies and practices agriculture.",
+    "answer": "agronomist",
+    "score_points": ["agronomist", "farmer"],
+    "explain": "从事并研究农业的人是农学家/农业生产者。原卷未附标准答案，供参考。"
+  },
+  {
+    "id": 20,
+    "type": "fill",
+    "title": "The ______ of a plant is the part that grows underground and absorbs water and nutrients.",
+    "answer": "root",
+    "score_points": ["root"],
+    "explain": "植物长在地下、吸收水分和养分的部分是根。原卷未附标准答案，供参考。"
+  },
+  {
+    "id": 21,
+    "type": "fill",
+    "title": "______ is the process of cutting and gathering crops when they are ripe.",
+    "answer": "Harvesting",
+    "score_points": ["Harvesting", "harvesting"],
+    "explain": "作物成熟后收割归仓的过程叫收获。原卷未附标准答案，供参考。"
+  },
+  {
+    "id": 22,
+    "type": "fill",
+    "title": "The use of genetically modified organisms (GMOs) in agriculture is a ______ issue.",
+    "answer": "controversial",
+    "score_points": ["controversial", "global", "social"],
+    "explain": "转基因生物在农业中的应用是一个有争议的（全球性/社会）议题。原卷未附标准答案，供参考。"
+  },
+  {
+    "id": 23,
+    "type": "fill",
+    "title": "______ is a measure of the acidity or alkalinity of the soil.",
+    "answer": "pH",
+    "score_points": ["pH", "ph"],
+    "explain": "pH 用来衡量土壤的酸碱度。原卷未附标准答案，供参考。"
+  },
+  {
+    "id": 24,
+    "type": "fill",
+    "title": "A ______ is a large machine used for plowing the land.",
+    "answer": "plough",
+    "score_points": ["plough", "plow", "tractor"],
+    "explain": "耕地用的大型机械是犁/拖拉机。原卷未附标准答案，供参考。"
+  },
+  {
+    "id": 25,
+    "type": "fill",
+    "title": "The ______ system of a plant is responsible for transporting water and nutrients from the roots to the leaves.",
+    "answer": "root",
+    "score_points": ["root", "vascular"],
+    "explain": "把水分和养分从根运送到叶的是根系（维管系统）。原卷未附标准答案，供参考。"
+  },
+  {
+    "id": 26,
+    "type": "subjective",
+    "sub_kind": "short",
+    "title": "案例分析（1）：结合材料，分析小麦产量下降、品质变差的可能原因。",
+    "answer": "参考要点：土壤肥力下降（养分耗尽、连年连作）；病虫害加重；灌溉与施肥管理不当；土壤退化；遭遇气候变化或干旱、洪涝等。",
+    "score_points": [
+      "土壤肥力下降、养分不足（连年连作）",
+      "病虫害加重",
+      "施肥/灌溉管理不当",
+      "土壤退化",
+      "气候变化、干旱或洪涝等自然灾害"
+    ],
+    "explain": "材料线索：产量下降、品质变差、土壤贫瘠、病虫害增多。原卷未附标准答案，供参考。"
+  },
+  {
+    "id": 27,
+    "type": "subjective",
+    "sub_kind": "short",
+    "title": "案例分析（2）：给出一些切实可行的改良措施。",
+    "answer": "参考要点：轮作倒茬；增施有机肥、合理配施氮磷钾肥；病虫害综合防治；改良土壤；节水灌溉；选用良种、合理密植。",
+    "score_points": [
+      "轮作倒茬，改善土壤",
+      "增施有机肥，合理配施氮磷钾肥",
+      "病虫害综合防治",
+      "改良土壤结构",
+      "节水灌溉",
+      "选用良种、合理密植"
+    ],
+    "explain": "针对产量与品质下降、土壤贫瘠、病虫害增多逐条提出对策。原卷未附标准答案，供参考。"
+  },
+  {
+    "id": 28,
+    "type": "subjective",
+    "sub_kind": "essay",
+    "title": "翻译题：将下面这段英文翻译成中文。",
+    "answer": "参考译文：农业是国民经济的基础，为人们的日常生活和工业生产提供食物、纤维以及其他原料。在现代农业中，精准农业、基因工程、农业机器人等先进技术正被广泛应用，以提高作物产量、降低成本并保护环境。然而，农业也面临气候变化、土壤退化和水资源短缺等挑战。我们需要采取有效措施解决这些问题，推动农业可持续发展。",
+    "score_points": [
+      "农业是国民经济的基础",
+      "为生活和工业生产提供食物、纤维及其他原料",
+      "精准农业、基因工程、农业机器人等技术提高产量、降低成本、保护环境",
+      "面临气候变化、土壤退化、水资源短缺等挑战",
+      "采取有效措施，促进农业可持续发展"
+    ],
+    "explain": "原文：Agriculture is the foundation of the national economy. It provides food, fiber, and other raw materials for people's daily life and industrial production. In modern agriculture, advanced technologies such as precision farming, genetic engineering, and agricultural robots are being widely used to improve crop yields, reduce costs, and protect the environment. However, there are also some challenges in agriculture, such as climate change, soil degradation, and water scarcity. We need to take effective measures to address these issues and promote the sustainable development of agriculture."
+  }
+]

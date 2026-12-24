@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "quiz-plugin",
+  "description": "导入复习资料，本地刷题、自动批改、错题专练。",
+  "extensions": {
+    "com.doubao": {
+      "icon": "./com.doubao/assets/icon.png",
+      "displayName": {
+        "zh": "出题酱",
+        "en": "QuizPilot"
+      },
+      "displayDescription": {
+        "zh": "导入复习资料，本地刷题、自动批改、错题专练。",
+        "en": "Import study material, practice questions, grade locally, and review wrong answers."
+      }
+    }
+  },
+  "id": "7722704496500952038"
+}
